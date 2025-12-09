@@ -10,7 +10,6 @@ Ein WordPress-Plugin zur automatischen Überprüfung deiner Website auf Barriere
 - **Frontend-Scanner** (JavaScript) für:
   - Fehlende `alt`-Attribute bei Bildern
   - Niedrige Farbkontraste
-  - (Platzhalter für weitere Prüfungen: ARIA, Überschriftenstruktur, Tastaturfallen)
 
 ## Installation
 
